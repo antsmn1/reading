@@ -107,6 +107,9 @@
     var primary = b.finished || b.sortDate || "";
     // Pad YYYY-MM so it compares in finish-date order with YYYY-MM-DD.
     if (/^\d{4}-\d{2}$/.test(primary)) primary += "-00";
+    // Year-only dates sort at the start of the year, so they don't
+    // outrank books whose month or day is known.
+    if (/^\d{4}$/.test(primary)) primary += "-00-00";
     var tie = (typeof b.sort === "number") ? b.sort : 0;
     return primary + ":" + String(tie).padStart(6, "0");
   }

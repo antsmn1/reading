@@ -226,6 +226,14 @@
           "cover": "covers/demian.jpg",
           "status": "list",
           "url": "https://openlibrary.org/works/OL30457295W"
+        },
+        {
+          "shelf": "the-upanishads",
+          "why": "2023"
+        },
+        {
+          "shelf": "bhagavad-gita",
+          "why": "2024"
         }
       ]
     },
@@ -386,6 +394,453 @@
         {
           "shelf": "oresteia",
           "why": "Nov 10–18"
+        },
+        {
+          "shelf": "conversations-of-socrates",
+          "why": "2022"
+        }
+      ]
+    },
+    {
+      "id": "the-hobbit",
+      "title": "The Hobbit",
+      "subtitle": "",
+      "author": "J. R. R. Tolkien",
+      "status": "finished",
+      "dateLabel": "2025",
+      "datesApproximate": true,
+      "sortDate": "2025",
+      "cover": "covers/the-hobbit.jpg",
+      "edition": {
+        "publisher": "Del Rey / Ballantine",
+        "details": "Del Rey/Ballantine mass-market paperback.",
+        "format": "Paperback",
+        "isbn": "9780345339683",
+        "pages": "320 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "J. R. R. Tolkien (1892–1973) was an English writer and professor of Anglo-Saxon at Oxford. The Hobbit, first published in 1937, follows Bilbo Baggins from his home in the Shire to the Lonely Mountain, and is a prelude to The Lord of the Rings.",
+      "related": [
+        {
+          "shelf": "fellowship-of-the-ring",
+          "why": "2022"
+        }
+      ]
+    },
+    {
+      "id": "bhagavad-gita",
+      "title": "The Bhagavad Gita",
+      "subtitle": "",
+      "author": "translated by Eknath Easwaran",
+      "status": "finished",
+      "dateLabel": "2024",
+      "datesApproximate": true,
+      "sortDate": "2024",
+      "cover": "covers/bhagavad-gita.jpg",
+      "edition": {
+        "publisher": "Nilgiri Press",
+        "details": "Introduced and translated by Eknath Easwaran. Second edition. A Classic of Indian Spirituality.",
+        "format": "Paperback",
+        "isbn": "9781586380199",
+        "pages": "296 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "The Bhagavad Gita is a Sanskrit dialogue in the Mahabharata, in which Krishna instructs the warrior Arjuna on duty, action, and devotion. Eknath Easwaran (1910–1999) was an Indian-born teacher and the founder of the Blue Mountain Center of Meditation; this is his widely read English translation.",
+      "related": [
+        {
+          "shelf": "the-upanishads",
+          "why": "2023"
+        },
+        {
+          "shelf": "siddhartha",
+          "why": "Nov 3–8"
+        }
+      ]
+    },
+    {
+      "id": "letters-on-ethics",
+      "title": "Letters on Ethics",
+      "subtitle": "To Lucilius",
+      "author": "Lucius Annaeus Seneca",
+      "status": "finished",
+      "dateLabel": "2024",
+      "datesApproximate": true,
+      "sortDate": "2024",
+      "cover": "covers/letters-on-ethics.jpg",
+      "edition": {
+        "publisher": "University of Chicago Press",
+        "details": "Selections. Translated with an introduction and commentary by Margaret Graver and A. A. Long. The Complete Works of Lucius Annaeus Seneca.",
+        "format": "Paperback",
+        "isbn": "9780226528434",
+        "pages": "604 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Lucius Annaeus Seneca (c. 4 BC–AD 65), known as Seneca the Younger, was a Roman Stoic philosopher, dramatist, and adviser to the emperor Nero. The Letters on Ethics (Epistulae Morales ad Lucilium), addressed to his friend Lucilius, are moral essays in letter form.",
+      "related": [
+        {
+          "shelf": "meditations",
+          "why": "2020"
+        }
+      ]
+    },
+    {
+      "id": "the-martian",
+      "title": "The Martian",
+      "subtitle": "",
+      "author": "Andy Weir",
+      "status": "finished",
+      "dateLabel": "2023",
+      "datesApproximate": true,
+      "sortDate": "2023",
+      "cover": "covers/the-martian.jpg",
+      "edition": {
+        "publisher": "Broadway Books",
+        "format": "Paperback",
+        "isbn": "9780553418026",
+        "pages": "388 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Andy Weir (born 1972) is an American novelist. The Martian (2011) began as a serialized story on his website and follows an astronaut stranded on Mars as he works to survive and signal for rescue.",
+      "related": []
+    },
+    {
+      "id": "the-upanishads",
+      "title": "The Upanishads",
+      "subtitle": "",
+      "author": "translated by Eknath Easwaran",
+      "status": "finished",
+      "dateLabel": "2023",
+      "datesApproximate": true,
+      "sortDate": "2023",
+      "cover": "covers/the-upanishads.jpg",
+      "edition": {
+        "publisher": "Nilgiri Press",
+        "details": "Introduced and translated by Eknath Easwaran. Second edition. A Classic of Indian Spirituality.",
+        "format": "Paperback",
+        "isbn": "9781586380212",
+        "pages": "368 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "The Upanishads are ancient Sanskrit texts at the end of the Vedas, composed over several centuries, and a foundation of later Hindu philosophy. Eknath Easwaran (1910–1999) was an Indian-born teacher and the founder of the Blue Mountain Center of Meditation; this is his English translation.",
+      "related": [
+        {
+          "shelf": "bhagavad-gita",
+          "why": "2024"
+        },
+        {
+          "shelf": "siddhartha",
+          "why": "Nov 3–8"
+        }
+      ]
+    },
+    {
+      "id": "conversations-of-socrates",
+      "title": "Conversations of Socrates",
+      "subtitle": "",
+      "author": "Xenophon",
+      "status": "finished",
+      "dateLabel": "2022",
+      "datesApproximate": true,
+      "sortDate": "2022",
+      "cover": "covers/conversations-of-socrates.jpg",
+      "edition": {
+        "publisher": "Penguin Classics",
+        "details": "Translated by Hugh Tredennick and Robin Waterfield, edited with an introduction by Robin Waterfield. Includes Socrates’ Defence, Memoirs of Socrates, The Dinner-Party, and The Estate-Manager.",
+        "format": "Paperback",
+        "isbn": "9780140445176",
+        "pages": "366 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Xenophon (c. 430–354 BC) was an Athenian soldier, historian, and a student of Socrates. Conversations of Socrates collects four of his Socratic works—the Memoirs, the Dinner-Party, the Estate-Manager, and Socrates’ Defence—a different surviving portrait of Socrates from Plato’s dialogues.",
+      "related": [
+        {
+          "shelf": "last-days-of-socrates",
+          "why": "March 13 – April 28, 2025"
+        }
+      ]
+    },
+    {
+      "id": "fellowship-of-the-ring",
+      "title": "The Fellowship of the Ring",
+      "subtitle": "The Lord of the Rings, Part One",
+      "author": "J. R. R. Tolkien",
+      "status": "finished",
+      "dateLabel": "2022",
+      "datesApproximate": true,
+      "sortDate": "2022",
+      "cover": "covers/fellowship-of-the-ring.jpg",
+      "edition": {
+        "publisher": "Del Rey",
+        "details": "Del Rey mass-market paperback, part of a three-volume boxed set.",
+        "format": "Paperback",
+        "isbn": "9780345339706",
+        "pages": "458 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "J. R. R. Tolkien (1892–1973) was an English writer and professor of Anglo-Saxon at Oxford. The Fellowship of the Ring (1954) is the first volume of The Lord of the Rings.",
+      "related": [
+        {
+          "shelf": "the-hobbit",
+          "why": "2025"
+        }
+      ]
+    },
+    {
+      "id": "black-swan",
+      "title": "The Black Swan",
+      "subtitle": "The Impact of the Highly Improbable",
+      "author": "Nassim Nicholas Taleb",
+      "status": "finished",
+      "dateLabel": "2021, reread",
+      "datesApproximate": true,
+      "sortDate": "2021",
+      "cover": "covers/black-swan.jpg",
+      "edition": {
+        "publisher": "Random House Trade Paperbacks",
+        "details": "Second edition.",
+        "format": "Paperback",
+        "isbn": "9780812973815",
+        "pages": "444 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Nassim Nicholas Taleb (born 1960) is a Lebanese-American essayist, former options trader, and statistician. The Black Swan (2007), part of his Incerto series, is about rare, high-impact events that sit outside ordinary expectation.",
+      "related": [
+        {
+          "shelf": "antifragile",
+          "why": "2014"
+        }
+      ]
+    },
+    {
+      "id": "makers-of-rome",
+      "title": "Makers of Rome",
+      "subtitle": "Nine Lives",
+      "author": "Plutarch",
+      "status": "finished",
+      "dateLabel": "2021",
+      "datesApproximate": true,
+      "sortDate": "2021",
+      "cover": "covers/makers-of-rome.jpg",
+      "edition": {
+        "publisher": "Penguin Classics",
+        "details": "Translated and introduced by Ian Scott-Kilvert.",
+        "format": "Paperback",
+        "isbn": "9780140441581",
+        "pages": "368 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Plutarch (c. 46–c. 119) was a Greek biographer and essayist from Chaeronea, later a Roman citizen. His Parallel Lives pairs Greek and Roman statesmen. Makers of Rome selects nine of the Roman lives, from Coriolanus to Mark Antony.",
+      "related": []
+    },
+    {
+      "id": "meditations",
+      "title": "Meditations",
+      "subtitle": "",
+      "author": "Marcus Aurelius",
+      "status": "finished",
+      "dateLabel": "2020",
+      "datesApproximate": true,
+      "sortDate": "2020",
+      "cover": "covers/meditations.jpg",
+      "edition": {
+        "publisher": "Modern Library",
+        "details": "Translated, with an introduction, by Gregory Hays.",
+        "format": "Paperback",
+        "isbn": "9780812968255",
+        "pages": "256 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Marcus Aurelius (121–180) was Roman emperor from 161 until his death, and a Stoic philosopher. The Meditations, written in Greek as a private notebook while he was on campaign, is a series of reflections on duty, death, and how to live.",
+      "related": [
+        {
+          "shelf": "letters-on-ethics",
+          "why": "2024"
+        }
+      ]
+    },
+    {
+      "id": "dune",
+      "title": "Dune",
+      "subtitle": "",
+      "author": "Frank Herbert",
+      "status": "finished",
+      "dateLabel": "2020",
+      "datesApproximate": true,
+      "sortDate": "2020",
+      "cover": "covers/dune.jpg",
+      "edition": {
+        "publisher": "Ace",
+        "details": "Ace mass-market paperback.",
+        "format": "Paperback",
+        "isbn": "9780441172719",
+        "pages": "535 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Frank Herbert (1920–1986) was an American science-fiction writer. Dune (1965), his best-known novel, is set on the desert planet Arrakis and won the Hugo and Nebula awards; it became the first book in a series.",
+      "related": []
+    },
+    {
+      "id": "do-androids-dream",
+      "title": "Do Androids Dream of Electric Sheep?",
+      "subtitle": "",
+      "author": "Philip K. Dick",
+      "status": "finished",
+      "dateLabel": "2020",
+      "datesApproximate": true,
+      "sortDate": "2020",
+      "cover": "covers/do-androids-dream.jpg",
+      "edition": {
+        "publisher": "Del Rey",
+        "format": "Paperback",
+        "isbn": "9780345404473",
+        "pages": "256 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Philip K. Dick (1928–1982) was an American science-fiction writer whose novels often turn on memory, identity, and what counts as human. Do Androids Dream of Electric Sheep? (1968) is set in a post-apocalyptic San Francisco and was the basis for the film Blade Runner.",
+      "related": [
+        {
+          "shelf": "i-robot",
+          "why": "2020"
+        }
+      ]
+    },
+    {
+      "id": "hitchhikers-guide",
+      "title": "The Hitchhiker’s Guide to the Galaxy",
+      "subtitle": "",
+      "author": "Douglas Adams",
+      "status": "finished",
+      "dateLabel": "2020",
+      "datesApproximate": true,
+      "sortDate": "2020",
+      "cover": "covers/hitchhikers-guide.jpg",
+      "edition": {
+        "publisher": "Harmony Books",
+        "format": "Paperback",
+        "isbn": "9781400052929",
+        "pages": "215 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Douglas Adams (1952–2001) was an English writer and humorist. The Hitchhiker’s Guide to the Galaxy began as a BBC radio series in 1978 and was published as a novel in 1979, the first book in a series he later called a trilogy in five parts.",
+      "related": []
+    },
+    {
+      "id": "i-robot",
+      "title": "I, Robot",
+      "subtitle": "",
+      "author": "Isaac Asimov",
+      "status": "finished",
+      "dateLabel": "2020",
+      "datesApproximate": true,
+      "sortDate": "2020",
+      "cover": "covers/i-robot.jpg",
+      "edition": {
+        "publisher": "Del Rey",
+        "details": "Del Rey mass-market paperback.",
+        "format": "Paperback",
+        "isbn": "9780345314826",
+        "pages": "192 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Isaac Asimov (1920–1992) was an American writer and professor of biochemistry, and one of the most prolific science-fiction authors of the twentieth century. I, Robot (1950) collects nine stories about robots and the ethical rules that govern them, including his Three Laws of Robotics.",
+      "related": [
+        {
+          "shelf": "do-androids-dream",
+          "why": "2020"
+        }
+      ]
+    },
+    {
+      "id": "dropping-ashes-on-the-buddha",
+      "title": "Dropping Ashes on the Buddha",
+      "subtitle": "The Teaching of Zen Master Seung Sahn",
+      "author": "Seung Sahn",
+      "status": "finished",
+      "dateLabel": "2020",
+      "datesApproximate": true,
+      "sortDate": "2020",
+      "cover": "covers/dropping-ashes-on-the-buddha.jpg",
+      "edition": {
+        "publisher": "Grove Press",
+        "details": "Compiled and edited by Stephen Mitchell.",
+        "format": "Paperback",
+        "isbn": "9780802130525",
+        "pages": "232 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Seung Sahn (1927–2004) was a Korean Seon (Zen) master who taught widely in the United States and founded the Kwan Um School of Zen. Dropping Ashes on the Buddha collects his early American talks, encounters, and letters.",
+      "related": [
+        {
+          "shelf": "zen-flesh-zen-bones",
+          "why": "2016"
+        }
+      ]
+    },
+    {
+      "id": "zen-flesh-zen-bones",
+      "title": "Zen Flesh, Zen Bones",
+      "subtitle": "A Collection of Zen and Pre-Zen Writings",
+      "author": "Paul Reps and Nyogen Senzaki",
+      "status": "finished",
+      "dateLabel": "2016",
+      "datesApproximate": true,
+      "sortDate": "2016",
+      "cover": "covers/zen-flesh-zen-bones.jpg",
+      "edition": {
+        "publisher": "Tuttle Publishing",
+        "details": "Compiled by Paul Reps and Nyogen Senzaki.",
+        "format": "Paperback",
+        "isbn": "9780804831864",
+        "pages": "211 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Paul Reps (1895–1990) was an American artist and writer who helped introduce Zen to a Western audience. Nyogen Senzaki (1876–1958) was a Japanese Rinzai Zen monk who taught in the United States. Zen Flesh, Zen Bones (1957) collects Zen stories, the Gateless Gate, and related texts.",
+      "related": [
+        {
+          "shelf": "dropping-ashes-on-the-buddha",
+          "why": "2020"
+        }
+      ]
+    },
+    {
+      "id": "antifragile",
+      "title": "Antifragile",
+      "subtitle": "Things That Gain from Disorder",
+      "author": "Nassim Nicholas Taleb",
+      "status": "finished",
+      "dateLabel": "2014",
+      "datesApproximate": true,
+      "sortDate": "2014",
+      "cover": "covers/antifragile.jpg",
+      "edition": {
+        "publisher": "Random House Trade Paperbacks",
+        "format": "Paperback",
+        "isbn": "9780812979688",
+        "pages": "544 pages"
+      },
+      "notes": [],
+      "companions": [],
+      "authorNote": "Nassim Nicholas Taleb (born 1960) is a Lebanese-American essayist, former options trader, and statistician. Antifragile (2012), part of his Incerto series, argues that some systems grow stronger when exposed to disorder and stress.",
+      "related": [
+        {
+          "shelf": "black-swan",
+          "why": "2021, reread"
         }
       ]
     }
