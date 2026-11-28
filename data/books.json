@@ -413,7 +413,7 @@
       "cover": "covers/the-hobbit.jpg",
       "edition": {
         "publisher": "Del Rey / Ballantine",
-        "details": "Del Rey/Ballantine mass-market paperback.",
+        "details": "Del Rey/Ballantine mass-market paperback, from the four-book boxed set The Hobbit and The Lord of the Rings (ISBN 9780345538376).",
         "format": "Paperback",
         "isbn": "9780345339683",
         "pages": "320 pages"
@@ -577,7 +577,7 @@
       "cover": "covers/fellowship-of-the-ring.jpg",
       "edition": {
         "publisher": "Del Rey",
-        "details": "Del Rey mass-market paperback, part of a three-volume boxed set.",
+        "details": "Del Rey mass-market paperback, from the four-book boxed set The Hobbit and The Lord of the Rings (ISBN 9780345538376).",
         "format": "Paperback",
         "isbn": "9780345339706",
         "pages": "458 pages"
@@ -621,7 +621,7 @@
     },
     {
       "id": "makers-of-rome",
-      "title": "Makers of Rome",
+      "title": "The Makers of Rome",
       "subtitle": "Nine Lives",
       "author": "Plutarch",
       "status": "finished",
@@ -653,10 +653,10 @@
       "cover": "covers/meditations.jpg",
       "edition": {
         "publisher": "Modern Library",
-        "details": "Translated, with an introduction, by Gregory Hays.",
+        "details": "Translated by Gregory Hays, with a foreword by Ryan Holiday.",
         "format": "Paperback",
         "isbn": "9780812968255",
-        "pages": "256 pages"
+        "pages": "272 pages"
       },
       "notes": [],
       "companions": [],
@@ -702,9 +702,10 @@
       "cover": "covers/do-androids-dream.jpg",
       "edition": {
         "publisher": "Del Rey",
+        "details": "Del Rey trade paperback, 2017. The inspiration for the Blade Runner films.",
         "format": "Paperback",
-        "isbn": "9780345404473",
-        "pages": "256 pages"
+        "isbn": "9781524796976",
+        "pages": "240 pages"
       },
       "notes": [],
       "companions": [],
@@ -727,10 +728,11 @@
       "sortDate": "2020",
       "cover": "covers/hitchhikers-guide.jpg",
       "edition": {
-        "publisher": "Harmony Books",
+        "publisher": "Del Rey",
+        "details": "Del Rey mass-market paperback.",
         "format": "Paperback",
-        "isbn": "9781400052929",
-        "pages": "215 pages"
+        "isbn": "9780345391803",
+        "pages": "224 pages"
       },
       "notes": [],
       "companions": [],
@@ -748,11 +750,11 @@
       "sortDate": "2020",
       "cover": "covers/i-robot.jpg",
       "edition": {
-        "publisher": "Del Rey",
-        "details": "Del Rey mass-market paperback.",
+        "publisher": "Bantam Spectra",
+        "details": "Trade paperback, 2008.",
         "format": "Paperback",
-        "isbn": "9780345314826",
-        "pages": "192 pages"
+        "isbn": "9780553382563",
+        "pages": "256 pages"
       },
       "notes": [],
       "companions": [],
